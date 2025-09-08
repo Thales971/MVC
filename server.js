@@ -13,21 +13,20 @@ const serverPort = process.env.PORT || 3001;
 
 // Rota principal GET para "/"
 app.get("/", (req, res) => {
-    res.json({
-        message: "🦸‍♂️ API dos Super-Heróis funcionando!",
-        endpoints: {
-            herois: "/herois",
-            viloes: "/viloes"
-        }
-    });
+  res.json({
+    message: "🦸‍♂️ API dos Super-Heróis funcionando!",
+    endpoints: {
+      herois: "/herois",
+      viloes: "/viloes",
+    },
+  });
 });
 
 // Rotas implementadas
 app.use("/herois", heroisRoutes);
 app.use("/viloes", viloesRoutes);
 
-
 // Iniciar servidor escutando na porta definida
 app.listen(serverPort, () => {
-    console.log(`🦸‍♂️ Servidor rodando em http://localhost:${serverPort} 🦸‍♂️`);
+  console.log(`🦸‍♂️ Servidor rodando em http://localhost:${serverPort} 🦸‍♂️`);
 });

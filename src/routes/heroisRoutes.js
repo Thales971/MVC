@@ -7,5 +7,4 @@ const router = express.Router();
 router.get("/", getAllHerois);
 router.post("/", createHeroi);
 
-export default router;  
-
+export default router;
